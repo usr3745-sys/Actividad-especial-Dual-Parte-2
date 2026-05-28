@@ -1,4 +1,4 @@
-package net.salesianos.Investigadores;
+package net.salesianos.investigadores;
 
 public abstract class Investigador {
     private String nombre;
